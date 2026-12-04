@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit phone screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NC Life & Health Exam Study</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+
+    <!-- SCREEN 1: Home -->
+    <section id="home-screen">
+      <h1>NC Life & Health<br>Exam Study</h1>
+
+      <label for="topic-select">Topic</label>
+      <select id="topic-select"></select>
+
+      <button id="start-btn" class="primary">Practice questions</button>
+      <button id="review-btn" class="secondary">Review my mistakes</button>
+
+      <p id="home-stats" class="muted"></p>
+
+      <p class="note">
+        These are practice questions for study, not real exam questions.
+        Always check facts against your official course book, especially
+        North Carolina laws and rules.
+      </p>
+    </section>
+
+    <!-- SCREEN 2: A question -->
+    <section id="quiz-screen" hidden>
+      <div class="top-row">
+        <span id="progress" class="muted"></span>
+        <button id="quit-btn" class="link">Quit</button>
+      </div>
+      <span id="topic-tag" class="tag"></span>
+      <h2 id="question-text"></h2>
+      <div id="choices"></div>
+      <div id="feedback" hidden>
+        <p id="result-text"></p>
+        <p id="why-text"></p>
+        <button id="next-btn" class="primary">Next</button>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: Finished -->
+    <section id="done-screen" hidden>
+      <h2>Session complete</h2>
+      <p id="score-text" class="big"></p>
+      <p id="done-message" class="muted"></p>
+      <button id="home-btn" class="primary">Back to start</button>
+    </section>
+
+  </main>
+
+  <!-- Load the questions first, then the app that uses them -->
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
